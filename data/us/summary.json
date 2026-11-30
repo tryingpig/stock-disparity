@@ -9,7 +9,7 @@
     "subtitle": "미국 주요 지수 + GICS 11개 섹터 SPDR ETF · 100일 이격도 기반 (이그전 해석법)",
     "index_heading": "미국 주요 지수"
   },
-  "updated_at": "2026-11-28T12:46:31+09:00",
+  "updated_at": "2026-11-30T15:35:52+09:00",
   "as_of_date": "2026-11-27",
   "ma_period": 100,
   "ma_periods": [
@@ -111,7 +111,7 @@
       "theme": "미국 소형주 2000",
       "price": 2750.3,
       "ma10": 2699.55,
-      "ma20": 2753.7,
+      "ma20": 2753.71,
       "ma": 2878.74,
       "disparity": 95.54,
       "zone": "cooldown",
