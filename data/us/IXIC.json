@@ -15,13 +15,13 @@
   "market": {
     "state": "bear",
     "label": "하락장",
-    "score": -89.0,
+    "score": -86.9,
     "cross": false,
     "up10": false,
     "up20": false,
-    "spread_pct": -2.25,
-    "slope10_pct": -2.09,
-    "slope20_pct": -1.88
+    "spread_pct": -2.19,
+    "slope10_pct": -1.97,
+    "slope20_pct": -1.82
   },
   "series": [
     {
@@ -10418,11 +10418,11 @@
     },
     {
       "date": "2026-12-01",
-      "price": 24509.81,
-      "ma10": 23978.26,
-      "ma20": 24529.14,
-      "ma": 25964.09,
-      "disparity": 94.4
+      "price": 24800.05,
+      "ma10": 24007.28,
+      "ma20": 24543.66,
+      "ma": 25967.0,
+      "disparity": 95.51
     }
   ]
 }
