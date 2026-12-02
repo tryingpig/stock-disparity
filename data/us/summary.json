@@ -9,7 +9,7 @@
     "subtitle": "미국 주요 지수 + GICS 11개 섹터 SPDR ETF · 100일 이격도 기반 (이그전 해석법)",
     "index_heading": "미국 주요 지수"
   },
-  "updated_at": "2026-12-02T13:05:08+09:00",
+  "updated_at": "2026-12-02T20:33:34+09:00",
   "as_of_date": "2026-12-01",
   "ma_period": 100,
   "ma_periods": [
@@ -58,7 +58,7 @@
       "name_en": "Nasdaq Composite Index",
       "theme": "기술주 중심 종합지수",
       "price": 24800.05,
-      "ma10": 24007.28,
+      "ma10": 24007.29,
       "ma20": 24543.66,
       "ma": 25967.0,
       "disparity": 95.51,
@@ -111,7 +111,7 @@
       "theme": "미국 소형주 2000",
       "price": 2766.06,
       "ma10": 2697.94,
-      "ma20": 2748.68,
+      "ma20": 2748.69,
       "ma": 2874.21,
       "disparity": 96.24,
       "zone": "cooldown",
