@@ -9,7 +9,7 @@
     "subtitle": "코스피·코스닥 + 한국 섹터 ETF · 50일 이격도 기반 (이그전 해석법)",
     "index_heading": "한국 주요 지수 (코스피·코스닥)"
   },
-  "updated_at": "2026-12-10T22:20:25+09:00",
+  "updated_at": "2026-12-11T08:47:53+09:00",
   "as_of_date": "2026-12-10",
   "ma_period": 50,
   "ma_periods": [
@@ -31,24 +31,24 @@
       "name_ko": "코스피",
       "name_en": "KOSPI Composite Index",
       "theme": "한국 종합주가지수",
-      "price": 5351.09,
-      "ma10": 5269.44,
-      "ma20": 5112.63,
-      "ma": 5572.56,
-      "disparity": 96.03,
+      "price": 5260.88,
+      "ma10": 5205.45,
+      "ma20": 5112.21,
+      "ma": 5602.95,
+      "disparity": 93.89,
       "zone": "cooldown",
       "market": {
         "state": "bull",
         "label": "상승장",
-        "score": 75.5,
+        "score": 73.8,
         "cross": true,
         "up10": true,
         "up20": true,
-        "spread_pct": 3.07,
-        "slope10_pct": 4.8,
-        "slope20_pct": 0.36
+        "spread_pct": 1.82,
+        "slope10_pct": 4.31,
+        "slope20_pct": 0.49
       },
-      "as_of_date": "2026-12-10"
+      "as_of_date": "2026-12-09"
     },
     {
       "ticker": "KQ11",
@@ -57,24 +57,24 @@
       "name_ko": "코스닥",
       "name_en": "KOSDAQ Composite Index",
       "theme": "코스닥 종합지수",
-      "price": 733.78,
-      "ma10": 727.22,
-      "ma20": 694.43,
-      "ma": 742.25,
-      "disparity": 98.86,
+      "price": 724.63,
+      "ma10": 719.41,
+      "ma20": 692.56,
+      "ma": 744.57,
+      "disparity": 97.32,
       "zone": "cooldown",
       "market": {
         "state": "bull",
         "label": "상승장",
-        "score": 98.0,
+        "score": 100.0,
         "cross": true,
         "up10": true,
         "up20": true,
-        "spread_pct": 4.72,
-        "slope10_pct": 5.1,
-        "slope20_pct": 1.86
+        "spread_pct": 3.88,
+        "slope10_pct": 5.06,
+        "slope20_pct": 2.17
       },
-      "as_of_date": "2026-12-10"
+      "as_of_date": "2026-12-09"
     }
   ],
   "sectors": [
