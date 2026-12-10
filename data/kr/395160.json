@@ -15,13 +15,13 @@
   "market": {
     "state": "bull",
     "label": "상승장",
-    "score": 76.6,
+    "score": 76.5,
     "cross": true,
     "up10": true,
     "up20": true,
-    "spread_pct": 4.47,
-    "slope10_pct": 6.06,
-    "slope20_pct": 0.44
+    "spread_pct": 4.45,
+    "slope10_pct": 6.04,
+    "slope20_pct": 0.43
   },
   "series": [
     {
@@ -9938,11 +9938,11 @@
     },
     {
       "date": "2026-12-10",
-      "price": 28695.0,
-      "ma10": 28664.0,
-      "ma20": 27438.75,
-      "ma": 31371.6,
-      "disparity": 91.47
+      "price": 28630.0,
+      "ma10": 28657.5,
+      "ma20": 27435.5,
+      "ma": 31370.3,
+      "disparity": 91.26
     }
   ]
 }
