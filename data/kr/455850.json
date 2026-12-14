@@ -15,13 +15,13 @@
   "market": {
     "state": "sideways",
     "label": "횡보장",
-    "score": 53.1,
+    "score": 31.5,
     "cross": true,
     "up10": true,
     "up20": false,
-    "spread_pct": 2.86,
-    "slope10_pct": 2.93,
-    "slope20_pct": -1.08
+    "spread_pct": 2.38,
+    "slope10_pct": 1.6,
+    "slope20_pct": -1.64
   },
   "series": [
     {
@@ -6559,6 +6559,14 @@
       "ma20": 18284.75,
       "ma": 21547.1,
       "disparity": 80.71
+    },
+    {
+      "date": "2026-12-14",
+      "price": 17740.0,
+      "ma10": 18683.0,
+      "ma20": 18248.75,
+      "ma": 21283.6,
+      "disparity": 83.35
     }
   ]
 }
