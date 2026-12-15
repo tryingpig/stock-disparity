@@ -19,9 +19,9 @@
     "cross": true,
     "up10": true,
     "up20": true,
-    "spread_pct": 6.16,
-    "slope10_pct": 6.25,
-    "slope20_pct": 2.0
+    "spread_pct": 6.24,
+    "slope10_pct": 6.41,
+    "slope20_pct": 2.08
   },
   "series": [
     {
@@ -10418,11 +10418,11 @@
     },
     {
       "date": "2026-12-15",
-      "price": 14410.0,
-      "ma10": 14679.5,
-      "ma20": 13827.75,
-      "ma": 14744.1,
-      "disparity": 97.73
+      "price": 14640.0,
+      "ma10": 14702.5,
+      "ma20": 13839.25,
+      "ma": 14748.7,
+      "disparity": 99.26
     }
   ]
 }
