@@ -13,25 +13,17 @@
   ],
   "slope_lookback": 5,
   "market": {
-    "state": "sideways",
-    "label": "횡보장",
-    "score": -28.1,
-    "cross": true,
+    "state": "bear",
+    "label": "하락장",
+    "score": -41.4,
+    "cross": false,
     "up10": false,
     "up20": false,
-    "spread_pct": 0.17,
-    "slope10_pct": -0.7,
+    "spread_pct": -0.2,
+    "slope10_pct": -1.29,
     "slope20_pct": -1.63
   },
   "series": [
-    {
-      "date": "2021-10-11",
-      "price": 14486.2,
-      "ma10": 14498.54,
-      "ma20": 14741.88,
-      "ma": 14569.22,
-      "disparity": 99.43
-    },
     {
       "date": "2021-10-12",
       "price": 14465.92,
@@ -10423,6 +10415,14 @@
       "ma20": 24018.9,
       "ma": 25806.69,
       "disparity": 90.32
+    },
+    {
+      "date": "2026-12-15",
+      "price": 23306.21,
+      "ma10": 23910.16,
+      "ma20": 23958.72,
+      "ma": 25790.0,
+      "disparity": 90.37
     }
   ]
 }
