@@ -13,25 +13,17 @@
   ],
   "slope_lookback": 5,
   "market": {
-    "state": "bull",
-    "label": "상승장",
-    "score": 71.4,
+    "state": "sideways",
+    "label": "횡보장",
+    "score": 44.7,
     "cross": true,
-    "up10": true,
+    "up10": false,
     "up20": true,
-    "spread_pct": 3.68,
-    "slope10_pct": 0.76,
-    "slope20_pct": 1.59
+    "spread_pct": 2.63,
+    "slope10_pct": -1.44,
+    "slope20_pct": 1.28
   },
   "series": [
-    {
-      "date": "2021-07-21",
-      "price": 12500.0,
-      "ma10": 12588.5,
-      "ma20": 12739.25,
-      "ma": 12896.9,
-      "disparity": 96.92
-    },
     {
       "date": "2021-07-22",
       "price": 12560.0,
@@ -10423,6 +10415,14 @@
       "ma20": 18922.5,
       "ma": 18726.4,
       "disparity": 99.57
+    },
+    {
+      "date": "2026-12-17",
+      "price": 18845.0,
+      "ma10": 19462.0,
+      "ma20": 18963.25,
+      "ma": 18671.4,
+      "disparity": 100.93
     }
   ]
 }
