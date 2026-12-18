@@ -9,7 +9,7 @@
     "subtitle": "미국 주요 지수 + GICS 11개 섹터 SPDR ETF · 100일 이격도 기반 (이그전 해석법)",
     "index_heading": "미국 주요 지수"
   },
-  "updated_at": "2026-12-18T13:12:54+09:00",
+  "updated_at": "2026-12-18T19:38:36+09:00",
   "as_of_date": "2026-12-17",
   "ma_period": 100,
   "ma_periods": [
@@ -83,7 +83,7 @@
       "name_ko": "다우존스",
       "name_en": "Dow Jones Industrial Average",
       "theme": "대형 우량주 30",
-      "price": 48973.8,
+      "price": 48973.79,
       "ma10": 49390.11,
       "ma20": 49794.53,
       "ma": 51886.74,
@@ -131,6 +131,33 @@
   ],
   "sectors": [
     {
+      "ticker": "XLRE",
+      "symbol": "XLRE",
+      "kind": "sector",
+      "name_ko": "부동산",
+      "name_en": "Real Estate Select Sector SPDR ETF",
+      "theme": "금리·REITs·배당",
+      "price": 44.21,
+      "ma10": 43.88,
+      "ma20": 43.67,
+      "ma": 43.32,
+      "disparity": 102.05,
+      "zone": "cooldown",
+      "market": {
+        "state": "sideways",
+        "label": "횡보장",
+        "score": 5.7,
+        "cross": true,
+        "up10": false,
+        "up20": false,
+        "spread_pct": 0.48,
+        "slope10_pct": -0.11,
+        "slope20_pct": -0.18
+      },
+      "as_of_date": "2026-12-17",
+      "rank": 1
+    },
+    {
       "ticker": "XLV",
       "symbol": "XLV",
       "kind": "sector",
@@ -155,7 +182,7 @@
         "slope20_pct": -1.17
       },
       "as_of_date": "2026-12-17",
-      "rank": 1
+      "rank": 2
     },
     {
       "ticker": "XLP",
@@ -182,34 +209,34 @@
         "slope20_pct": -0.91
       },
       "as_of_date": "2026-12-17",
-      "rank": 2
+      "rank": 3
     },
     {
-      "ticker": "XLRE",
-      "symbol": "XLRE",
+      "ticker": "XLC",
+      "symbol": "XLC",
       "kind": "sector",
-      "name_ko": "부동산",
-      "name_en": "Real Estate Select Sector SPDR ETF",
-      "theme": "금리·REITs·배당",
-      "price": 43.76,
-      "ma10": 43.85,
-      "ma20": 43.64,
-      "ma": 43.33,
-      "disparity": 100.99,
+      "name_ko": "커뮤니케이션 서비스",
+      "name_en": "Communication Services Select Sector SPDR ETF",
+      "theme": "광고·미디어·플랫폼",
+      "price": 111.12,
+      "ma10": 109.83,
+      "ma20": 108.07,
+      "ma": 109.4,
+      "disparity": 101.57,
       "zone": "cooldown",
       "market": {
-        "state": "sideways",
-        "label": "횡보장",
-        "score": 0.8,
+        "state": "bull",
+        "label": "상승장",
+        "score": 43.0,
         "cross": true,
-        "up10": false,
-        "up20": false,
-        "spread_pct": 0.48,
-        "slope10_pct": -0.3,
-        "slope20_pct": -0.39
+        "up10": true,
+        "up20": true,
+        "spread_pct": 1.63,
+        "slope10_pct": 0.08,
+        "slope20_pct": 0.64
       },
-      "as_of_date": "2026-12-16",
-      "rank": 3
+      "as_of_date": "2026-12-17",
+      "rank": 4
     },
     {
       "ticker": "XLU",
@@ -236,7 +263,7 @@
         "slope20_pct": -0.96
       },
       "as_of_date": "2026-12-17",
-      "rank": 4
+      "rank": 5
     },
     {
       "ticker": "XLY",
@@ -263,33 +290,6 @@
         "slope20_pct": -0.93
       },
       "as_of_date": "2026-12-17",
-      "rank": 5
-    },
-    {
-      "ticker": "XLC",
-      "symbol": "XLC",
-      "kind": "sector",
-      "name_ko": "커뮤니케이션 서비스",
-      "name_en": "Communication Services Select Sector SPDR ETF",
-      "theme": "광고·미디어·플랫폼",
-      "price": 108.8,
-      "ma10": 109.58,
-      "ma20": 107.79,
-      "ma": 109.38,
-      "disparity": 99.47,
-      "zone": "cooldown",
-      "market": {
-        "state": "bull",
-        "label": "상승장",
-        "score": 41.9,
-        "cross": true,
-        "up10": true,
-        "up20": true,
-        "spread_pct": 1.66,
-        "slope10_pct": 0.23,
-        "slope20_pct": 0.43
-      },
-      "as_of_date": "2026-12-16",
       "rank": 6
     },
     {
