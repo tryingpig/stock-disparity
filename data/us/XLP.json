@@ -15,15 +15,23 @@
   "market": {
     "state": "bear",
     "label": "하락장",
-    "score": -44.5,
+    "score": -37.1,
     "cross": false,
     "up10": false,
     "up20": false,
-    "spread_pct": -0.68,
-    "slope10_pct": -1.72,
-    "slope20_pct": -0.91
+    "spread_pct": -0.45,
+    "slope10_pct": -1.58,
+    "slope20_pct": -0.82
   },
   "series": [
+    {
+      "date": "2021-10-13",
+      "price": 61.49,
+      "ma10": 60.98,
+      "ma20": 61.32,
+      "ma": 61.7,
+      "disparity": 99.65
+    },
     {
       "date": "2021-10-14",
       "price": 62.18,
@@ -1490,7 +1498,7 @@
     },
     {
       "date": "2022-07-08",
-      "price": 65.07,
+      "price": 65.08,
       "ma10": 64.84,
       "ma20": 63.64,
       "ma": 66.25,
@@ -10415,14 +10423,6 @@
       "ma20": 90.81,
       "ma": 86.59,
       "disparity": 101.31
-    },
-    {
-      "date": "2026-12-17",
-      "price": 88.02,
-      "ma10": 90.03,
-      "ma20": 90.65,
-      "ma": 86.6,
-      "disparity": 101.64
     }
   ]
 }
