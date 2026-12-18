@@ -9,7 +9,7 @@
     "subtitle": "코스피·코스닥 + 한국 섹터 ETF · 50일 이격도 기반 (이그전 해석법)",
     "index_heading": "한국 주요 지수 (코스피·코스닥)"
   },
-  "updated_at": "2026-12-18T22:41:05+09:00",
+  "updated_at": "2026-12-19T02:58:18+09:00",
   "as_of_date": "2026-12-18",
   "ma_period": 50,
   "ma_periods": [
@@ -31,24 +31,24 @@
       "name_ko": "코스피",
       "name_en": "KOSPI Composite Index",
       "theme": "한국 종합주가지수",
-      "price": 5150.48,
-      "ma10": 5171.38,
-      "ma20": 5118.36,
-      "ma": 5359.86,
-      "disparity": 96.09,
+      "price": 5153.66,
+      "ma10": 5180.48,
+      "ma20": 5104.33,
+      "ma": 5389.37,
+      "disparity": 95.63,
       "zone": "cooldown",
       "market": {
         "state": "sideways",
         "label": "횡보장",
-        "score": 4.4,
+        "score": 10.5,
         "cross": true,
         "up10": false,
-        "up20": true,
-        "spread_pct": 1.04,
-        "slope10_pct": -2.14,
-        "slope20_pct": 0.33
+        "up20": false,
+        "spread_pct": 1.49,
+        "slope10_pct": -1.69,
+        "slope20_pct": -0.16
       },
-      "as_of_date": "2026-12-18"
+      "as_of_date": "2026-12-17"
     },
     {
       "ticker": "KQ11",
@@ -57,24 +57,24 @@
       "name_ko": "코스닥",
       "name_en": "KOSDAQ Composite Index",
       "theme": "코스닥 종합지수",
-      "price": 746.92,
-      "ma10": 730.07,
-      "ma20": 714.27,
-      "ma": 723.27,
-      "disparity": 103.27,
+      "price": 743.46,
+      "ma10": 726.52,
+      "ma20": 709.21,
+      "ma": 726.18,
+      "disparity": 102.38,
       "zone": "cooldown",
       "market": {
-        "state": "bull",
-        "label": "상승장",
-        "score": 74.1,
+        "state": "sideways",
+        "label": "횡보장",
+        "score": 69.0,
         "cross": true,
-        "up10": true,
+        "up10": false,
         "up20": true,
-        "spread_pct": 2.21,
-        "slope10_pct": 0.41,
-        "slope20_pct": 2.8
+        "spread_pct": 2.44,
+        "slope10_pct": -0.1,
+        "slope20_pct": 2.13
       },
-      "as_of_date": "2026-12-18"
+      "as_of_date": "2026-12-17"
     }
   ],
   "sectors": [
