@@ -15,7 +15,7 @@
   "market": {
     "state": "sideways",
     "label": "횡보장",
-    "score": -25.0,
+    "score": -25.1,
     "cross": false,
     "up10": false,
     "up20": true,
@@ -10418,11 +10418,11 @@
     },
     {
       "date": "2026-12-28",
-      "price": 2692.92,
-      "ma10": 2662.36,
-      "ma20": 2697.48,
+      "price": 2692.19,
+      "ma10": 2662.28,
+      "ma20": 2697.44,
       "ma": 2825.38,
-      "disparity": 95.31
+      "disparity": 95.29
     }
   ]
 }
